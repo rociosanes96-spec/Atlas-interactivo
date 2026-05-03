@@ -1,0 +1,1049 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260503210711RTVJ45</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202605032107118B3J8B</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Atlas interactivo de la Reconquista</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Evolución territorial y procesos históricos en la Península Ibérica</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Rocío Sánchez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>El alumnado elaborará un atlas interactivo digital en el que representará la evolución de los territorios durante la Reconquista, incluyendo mapas, líneas del tiempo, descripciones de acontecimientos relevantes y localización de los principales reinos. A través de esta actividad, se pretende que comprendan los cambios territoriales, identifiquen las distintas etapas del proceso y analicen las relaciones entre los diferentes grupos históricos. Además, se trabajará el desarrollo de la competencia digital mediante el uso de herramientas tecnológicas, así como habilidades de organización de la información, trabajo cooperativo y síntesis de contenidos.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777835099131</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-moq545uh-doxdi2gf9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Licencias y seguridad</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencias y seguridad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Licencias y seguridad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Licencias y seguridad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moq545uh-doxdi2gf9</odePageId>
+      <odeBlockId>block-1777832772797-qhv1xb9l0</odeBlockId>
+      <blockName>A tener en cuenta</blockName>
+      <iconName>alert</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moq545uh-doxdi2gf9</odePageId>
+          <odeBlockId>block-1777832772797-qhv1xb9l0</odeBlockId>
+          <odeIdeviceId>idevice-1777832772793-efutkjuga</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/LICENCIAS Y SEGURIDAD_page-0001.jpg" title="Licencias y seguridad" width="1250" height="3125" alt="Licencias y seguridad" /><img src="{{context_path}}/content/resources/LICENCIAS Y SEGURIDAD.pdf" alt="" /><img src="{{context_path}}/content/resources/LICENCIAS Y SEGURIDAD.pdf" title="Licencias y seguridad" alt="" width="NaN" height="NaN" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777832772793-efutkjuga","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/LICENCIAS Y SEGURIDAD_page-0001.jpg\" title=\"Licencias y seguridad\" width=\"1250\" height=\"3125\" alt=\"Licencias y seguridad\" /><img src=\"{{context_path}}/content/resources/LICENCIAS Y SEGURIDAD.pdf\" alt=\"\" /><img src=\"{{context_path}}/content/resources/LICENCIAS Y SEGURIDAD.pdf\" title=\"Licencias y seguridad\" alt=\"\" width=\"NaN\" height=\"NaN\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moq545ul-3mv4bnrvc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moq545ul-3mv4bnrvc</odePageId>
+      <odeBlockId>block-1777834580770-zkpusgjxk</odeBlockId>
+      <blockName>Entre profes:</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moq545ul-3mv4bnrvc</odePageId>
+          <odeBlockId>block-1777834580770-zkpusgjxk</odeBlockId>
+          <odeIdeviceId>idevice-1777834580767-ahxq3z24r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>1. Punto de partida</p>
+<p>Este proyecto propone una forma activa y significativa de acercar al alumnado a uno de los procesos históricos más complejos de la Edad Media en la península ibérica: la Reconquista. Lejos de limitarse a la memorización de fechas o nombres, el alumnado se convierte en protagonista de su propio aprendizaje mediante la creación de un atlas interactivo digital que refleje la evolución de los territorios a lo largo del tiempo.</p>
+<p>La propuesta combina el análisis histórico con el desarrollo de la competencia digital, fomentando además habilidades clave como la organización de la información, el trabajo cooperativo y la capacidad de síntesis. El resultado final será un producto visual, dinámico y navegable que permitirá comprender los cambios territoriales, identificar etapas y analizar las relaciones entre los distintos grupos históricos.</p>
+<p>2. Sentido didáctico del proyecto</p>
+<p>El valor de esta actividad reside en su enfoque competencial. No se trata solo de “saber qué ocurrió”, sino de:</p>
+<p>Interpretar procesos históricos complejos.<br />Relacionar acontecimientos en el tiempo y el espacio.<br />Construir conocimiento de forma colaborativa.<br />Utilizar herramientas digitales con una finalidad clara y comunicativa.<br />Además, el formato de atlas interactivo favorece la conexión entre contenidos, permitiendo al alumnado visualizar la historia como un proceso en constante transformación.</p>
+<p>3. Observaciones para su aplicación en el aula</p>
+<p>Conviene tener en cuenta algunos aspectos clave antes de iniciar el proyecto:</p>
+<p>Nivel de partida del alumnado: es recomendable dedicar sesiones previas a contextualizar el periodo histórico. Sin una base mínima, el trabajo puede convertirse en una simple recopilación superficial de información.<br />Competencia digital desigual: no todo el alumnado parte del mismo nivel en el uso de herramientas digitales. Será útil prever pequeños tutoriales o momentos de acompañamiento técnico.<br />Gestión del tiempo: este tipo de proyectos tiende a extenderse más de lo previsto. Es aconsejable dividirlo en fases claras (investigación, diseño, elaboración, revisión) con tiempos definidos.<br />Trabajo en grupo: aunque es una fortaleza del proyecto, también puede generar desequilibrios en la participación. Es importante asignar roles (investigador/a, diseñador/a, redactor/a, coordinador/a, etc.) para favorecer la implicación de todo el alumnado.<br />4. Recomendaciones metodológicas</p>
+<p>Para facilitar la implementación y mejorar los resultados, se sugieren las siguientes estrategias:</p>
+<p>Plantear una pregunta guía atractiva, por ejemplo: ¿Cómo cambió el mapa de la península ibérica a lo largo de la Reconquista? Esto ayuda a dar sentido al proyecto desde el inicio.<br />Ofrecer ejemplos visuales de atlas digitales o mapas interactivos. Ver modelos ayuda al alumnado a comprender qué se espera de ellos.<br />Secuenciar bien las tareas:Comprensión del contexto histórico.<br />Identificación de etapas clave.<br />Búsqueda y selección de información.<br />Elaboración de mapas y líneas del tiempo.<br />Integración en el atlas digital.<br />Fomentar la síntesis, evitando textos excesivamente largos. El objetivo es comunicar de forma clara y visual.<br />Incorporar momentos de revisión (auto y coevaluación), donde el alumnado pueda mejorar su trabajo antes de la entrega final.<br />Priorizar herramientas accesibles y sencillas, como editores de presentaciones interactivas, mapas digitales o plataformas colaborativas. La tecnología debe ser un medio, no una barrera.<br />Dar visibilidad al producto final: si es posible, compartir los atlas (en el aula, en la web del centro o con otras clases) aumenta la motivación y el sentido del trabajo.</p>
+<p>Para facilitarte el uso de este proyecto o similares te dejo la relación de tareas y criterios de evaluación planteada: </p>
+<p><img src="{{context_path}}/content/resources/mceclip1.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777834580767-ahxq3z24r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>1. Punto de partida</p>\n<p>Este proyecto propone una forma activa y significativa de acercar al alumnado a uno de los procesos históricos más complejos de la Edad Media en la península ibérica: la Reconquista. Lejos de limitarse a la memorización de fechas o nombres, el alumnado se convierte en protagonista de su propio aprendizaje mediante la creación de un atlas interactivo digital que refleje la evolución de los territorios a lo largo del tiempo.</p>\n<p>La propuesta combina el análisis histórico con el desarrollo de la competencia digital, fomentando además habilidades clave como la organización de la información, el trabajo cooperativo y la capacidad de síntesis. El resultado final será un producto visual, dinámico y navegable que permitirá comprender los cambios territoriales, identificar etapas y analizar las relaciones entre los distintos grupos históricos.</p>\n<p>2. Sentido didáctico del proyecto</p>\n<p>El valor de esta actividad reside en su enfoque competencial. No se trata solo de “saber qué ocurrió”, sino de:</p>\n<p>Interpretar procesos históricos complejos.<br />Relacionar acontecimientos en el tiempo y el espacio.<br />Construir conocimiento de forma colaborativa.<br />Utilizar herramientas digitales con una finalidad clara y comunicativa.<br />Además, el formato de atlas interactivo favorece la conexión entre contenidos, permitiendo al alumnado visualizar la historia como un proceso en constante transformación.</p>\n<p>3. Observaciones para su aplicación en el aula</p>\n<p>Conviene tener en cuenta algunos aspectos clave antes de iniciar el proyecto:</p>\n<p>Nivel de partida del alumnado: es recomendable dedicar sesiones previas a contextualizar el periodo histórico. Sin una base mínima, el trabajo puede convertirse en una simple recopilación superficial de información.<br />Competencia digital desigual: no todo el alumnado parte del mismo nivel en el uso de herramientas digitales. Será útil prever pequeños tutoriales o momentos de acompañamiento técnico.<br />Gestión del tiempo: este tipo de proyectos tiende a extenderse más de lo previsto. Es aconsejable dividirlo en fases claras (investigación, diseño, elaboración, revisión) con tiempos definidos.<br />Trabajo en grupo: aunque es una fortaleza del proyecto, también puede generar desequilibrios en la participación. Es importante asignar roles (investigador/a, diseñador/a, redactor/a, coordinador/a, etc.) para favorecer la implicación de todo el alumnado.<br />4. Recomendaciones metodológicas</p>\n<p>Para facilitar la implementación y mejorar los resultados, se sugieren las siguientes estrategias:</p>\n<p>Plantear una pregunta guía atractiva, por ejemplo: ¿Cómo cambió el mapa de la península ibérica a lo largo de la Reconquista? Esto ayuda a dar sentido al proyecto desde el inicio.<br />Ofrecer ejemplos visuales de atlas digitales o mapas interactivos. Ver modelos ayuda al alumnado a comprender qué se espera de ellos.<br />Secuenciar bien las tareas:Comprensión del contexto histórico.<br />Identificación de etapas clave.<br />Búsqueda y selección de información.<br />Elaboración de mapas y líneas del tiempo.<br />Integración en el atlas digital.<br />Fomentar la síntesis, evitando textos excesivamente largos. El objetivo es comunicar de forma clara y visual.<br />Incorporar momentos de revisión (auto y coevaluación), donde el alumnado pueda mejorar su trabajo antes de la entrega final.<br />Priorizar herramientas accesibles y sencillas, como editores de presentaciones interactivas, mapas digitales o plataformas colaborativas. La tecnología debe ser un medio, no una barrera.<br />Dar visibilidad al producto final: si es posible, compartir los atlas (en el aula, en la web del centro o con otras clases) aumenta la motivación y el sentido del trabajo.</p>\n<p>Para facilitarte el uso de este proyecto o similares te dejo la relación de tareas y criterios de evaluación planteada: </p>\n<p><img src=\"{{context_path}}/content/resources/mceclip1.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moq545us-hy6avywix</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRODUCTO FINAL</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moq545uu-hy09nzt5g</odePageId>
+  <odeParentPageId>page-moq545us-hy6avywix</odeParentPageId>
+  <pageName>Descripción y centro de interés</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción y centro de interés</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción y centro de interés</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moq545uu-hy09nzt5g</odePageId>
+      <odeBlockId>block-1777833370806-0ri85my01</odeBlockId>
+      <blockName>¿Qué voy a hacer y por qué?</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moq545uu-hy09nzt5g</odePageId>
+          <odeBlockId>block-1777833370806-0ri85my01</odeBlockId>
+          <odeIdeviceId>idevice-1777833370804-bljkmb214</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El proyecto se centra en el estudio de la Reconquista en la Península Ibérica, contenido propio del currículo de Geografía e Historia de 2º de ESO dentro del bloque de la Edad Media. Este periodo permite al alumnado comprender la formación histórica del territorio peninsular y la evolución de sus fronteras, así como las relaciones entre distintas culturas y religiones.</p>
+<p>Además, este centro de interés se vincula con la actualidad en la medida en que facilita la comprensión de la construcción histórica de los territorios, las identidades y la diversidad cultural. A través del análisis de los procesos históricos de convivencia, conflicto y cambio territorial, el alumnado puede establecer conexiones con realidades actuales, como la organización política del territorio, la diversidad cultural o los debates sobre identidad histórica.</p>
+<p>De este modo, el estudio de la Reconquista no se plantea únicamente como un contenido del pasado, sino como una herramienta para interpretar el presente, favoreciendo una comprensión más crítica y contextualizada de la realidad actual.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777833370804-bljkmb214","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El proyecto se centra en el estudio de la Reconquista en la Península Ibérica, contenido propio del currículo de Geografía e Historia de 2º de ESO dentro del bloque de la Edad Media. Este periodo permite al alumnado comprender la formación histórica del territorio peninsular y la evolución de sus fronteras, así como las relaciones entre distintas culturas y religiones.</p>\n<p>Además, este centro de interés se vincula con la actualidad en la medida en que facilita la comprensión de la construcción histórica de los territorios, las identidades y la diversidad cultural. A través del análisis de los procesos históricos de convivencia, conflicto y cambio territorial, el alumnado puede establecer conexiones con realidades actuales, como la organización política del territorio, la diversidad cultural o los debates sobre identidad histórica.</p>\n<p>De este modo, el estudio de la Reconquista no se plantea únicamente como un contenido del pasado, sino como una herramienta para interpretar el presente, favoreciendo una comprensión más crítica y contextualizada de la realidad actual.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moq545uw-okt67qpyl</odePageId>
+  <odeParentPageId>page-moq545us-hy6avywix</odeParentPageId>
+  <pageName>Herramientas digitales a utilizar</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas digitales a utilizar</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas digitales a utilizar</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Herramientas digitales a utilizar</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moq545uw-okt67qpyl</odePageId>
+      <odeBlockId>block-1777833469616-68zt4oqyg</odeBlockId>
+      <blockName>Herramientas digitales que voy a utilizar</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moq545uw-okt67qpyl</odePageId>
+          <odeBlockId>block-1777833469616-68zt4oqyg</odeBlockId>
+          <odeIdeviceId>idevice-1777833469613-30zvijidh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En la situación de aprendizaje “Atlas interactivo de la Reconquista”, correspondiente a la materia de Geografía e Historia de 2º de ESO, se propone el uso de<strong> varias herramientas digitales </strong>con el objetivo de que el alumnado elabore un producto final interactivo que represente la evolución territorial de la Península Ibérica durante la Edad Media. La finalidad principal del uso de estas herramientas es favorecer la comprensión del proceso histórico de la Reconquista mediante la representación visual, la organización de la información y el trabajo cooperativo, al mismo tiempo que se desarrolla la competencia digital del alumnado.</p>
+<p>En primer lugar, se utilizará <span style="color: #000000; background-color: #2dc26b;"><strong>Genially</strong></span> como herramienta principal para la creación del atlas interactivo, ya que permite diseñar mapas interactivos, integrar capas de información, insertar imágenes, textos y elementos multimedia, y construir un producto final dinámico y navegable. Su uso se justifica por su gran versatilidad, su carácter intuitivo y su adecuación al nivel competencial del alumnado de 2º de ESO, que puede así transformar contenidos históricos complejos en representaciones visuales claras y significativas.</p>
+<p>De manera complementaria, se podrán utilizar otras plataformas o recursos de creación de mapas interactivos como <span style="background-color: #2dc26b;"><strong>Google Earth Web</strong></span>, que permiten localizar espacios históricos, marcar puntos de interés y añadir descripciones explicativas. Estas herramientas se seleccionan por su facilidad de uso, su enfoque visual y su utilidad para trabajar la dimensión espacial de los procesos históricos.</p>
+<p>Asimismo, se empleará <span style="background-color: #2dc26b;"><strong>Canva</strong></span> para la elaboración de infografías, esquemas y recursos visuales que permitan sintetizar la información trabajada en clase de forma clara y estructurada.  Además, Google Drive se utilizará como espacio de trabajo colaborativo para la elaboración de documentos, organización de la información y redacción de contenidos, favoreciendo la coordinación del trabajo en grupo y el seguimiento del proceso por parte del docente. Finalmente, Moodle servirá como plataforma de gestión del proyecto, desde la cual se proporcionarán instrucciones, materiales, rúbricas de evaluación y se realizará el seguimiento de las distintas fases de la situación de aprendizaje.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777833469613-30zvijidh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En la situación de aprendizaje “Atlas interactivo de la Reconquista”, correspondiente a la materia de Geografía e Historia de 2º de ESO, se propone el uso de<strong> varias herramientas digitales </strong>con el objetivo de que el alumnado elabore un producto final interactivo que represente la evolución territorial de la Península Ibérica durante la Edad Media. La finalidad principal del uso de estas herramientas es favorecer la comprensión del proceso histórico de la Reconquista mediante la representación visual, la organización de la información y el trabajo cooperativo, al mismo tiempo que se desarrolla la competencia digital del alumnado.</p>\n<p>En primer lugar, se utilizará <span style=\"color: #000000; background-color: #2dc26b;\"><strong>Genially</strong></span> como herramienta principal para la creación del atlas interactivo, ya que permite diseñar mapas interactivos, integrar capas de información, insertar imágenes, textos y elementos multimedia, y construir un producto final dinámico y navegable. Su uso se justifica por su gran versatilidad, su carácter intuitivo y su adecuación al nivel competencial del alumnado de 2º de ESO, que puede así transformar contenidos históricos complejos en representaciones visuales claras y significativas.</p>\n<p>De manera complementaria, se podrán utilizar otras plataformas o recursos de creación de mapas interactivos como <span style=\"background-color: #2dc26b;\"><strong>Google Earth Web</strong></span>, que permiten localizar espacios históricos, marcar puntos de interés y añadir descripciones explicativas. Estas herramientas se seleccionan por su facilidad de uso, su enfoque visual y su utilidad para trabajar la dimensión espacial de los procesos históricos.</p>\n<p>Asimismo, se empleará <span style=\"background-color: #2dc26b;\"><strong>Canva</strong></span> para la elaboración de infografías, esquemas y recursos visuales que permitan sintetizar la información trabajada en clase de forma clara y estructurada.  Además, Google Drive se utilizará como espacio de trabajo colaborativo para la elaboración de documentos, organización de la información y redacción de contenidos, favoreciendo la coordinación del trabajo en grupo y el seguimiento del proceso por parte del docente. Finalmente, Moodle servirá como plataforma de gestión del proyecto, desde la cual se proporcionarán instrucciones, materiales, rúbricas de evaluación y se realizará el seguimiento de las distintas fases de la situación de aprendizaje.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moq545ux-rrgxuxrpo</odePageId>
+  <odeParentPageId>page-moq545us-hy6avywix</odeParentPageId>
+  <pageName>¿Por dónde empiezo?</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Por dónde empiezo?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Por dónde empiezo?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moq545ux-rrgxuxrpo</odePageId>
+      <odeBlockId>block-1777833880001-su3zeqqh7</odeBlockId>
+      <blockName>Herramientas donde te ofrezco información</blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moq545ux-rrgxuxrpo</odePageId>
+          <odeBlockId>block-1777833880001-su3zeqqh7</odeBlockId>
+          <odeIdeviceId>idevice-1777833879999-7jhcwphnk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://padlet.com/rociose96/atlas-hist-rico-reconquista-recursos-jg5vrnhomzmajve2">https://padlet.com/rociose96/atlas-hist-rico-reconquista-recursos-jg5vrnhomzmajve2</a></p>
+<p><a href="https://www.symbaloo.com/shared/AAAAA43QdCQAA41_WFs1zw==">https://www.symbaloo.com/shared/AAAAA43QdCQAA41_WFs1zw==</a></p>
+<p>Pincha en estos dos enlaces y descubrirás muchísima información que te va a ayudar a empezar. Puedes consultar desde qué es un Atlas, hasta como personalizarlo, pasando por enlaces donde encontrar información que podrás reflejar en tu Atlas interactivo. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777833879999-7jhcwphnk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://padlet.com/rociose96/atlas-hist-rico-reconquista-recursos-jg5vrnhomzmajve2\">https://padlet.com/rociose96/atlas-hist-rico-reconquista-recursos-jg5vrnhomzmajve2</a></p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAA43QdCQAA41_WFs1zw==\">https://www.symbaloo.com/shared/AAAAA43QdCQAA41_WFs1zw==</a></p>\n<p>Pincha en estos dos enlaces y descubrirás muchísima información que te va a ayudar a empezar. Puedes consultar desde qué es un Atlas, hasta como personalizarlo, pasando por enlaces donde encontrar información que podrás reflejar en tu Atlas interactivo. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moq545uy-9ejjx0vif</odePageId>
+  <odeParentPageId>page-moq545us-hy6avywix</odeParentPageId>
+  <pageName>Un poco de organización</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Un poco de organización</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Un poco de organización</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moq545uy-9ejjx0vif</odePageId>
+      <odeBlockId>block-1777834023015-l7h5ofs6c</odeBlockId>
+      <blockName>Organización a golpe de vista</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moq545uy-9ejjx0vif</odePageId>
+          <odeBlockId>block-1777834023015-l7h5ofs6c</odeBlockId>
+          <odeIdeviceId>idevice-1777834023013-c6nig1s4k</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Mira el siguiente mapa conceptual y, si en algún momento tienes dudas, podrás resolverlas rápidamente. </p>
+<p><img src="{{context_path}}/content/resources/mceclip0.jpg" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777834023013-c6nig1s4k","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Mira el siguiente mapa conceptual y, si en algún momento tienes dudas, podrás resolverlas rápidamente. </p>\n<p><img src=\"{{context_path}}/content/resources/mceclip0.jpg\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moq545vb-7r0geoqpx</odePageId>
+  <odeParentPageId>page-moq545us-hy6avywix</odeParentPageId>
+  <pageName>Tareas y criterios de evaluación</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tareas y criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tareas y criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moq545vb-7r0geoqpx</odePageId>
+      <odeBlockId>block-1777834290411-el2y8zjnz</odeBlockId>
+      <blockName>¿Qué criterios evalúa cada tarea?</blockName>
+      <iconName>objectives</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moq545vb-7r0geoqpx</odePageId>
+          <odeBlockId>block-1777834290411-el2y8zjnz</odeBlockId>
+          <odeIdeviceId>idevice-1777834290408-2wa41z7ms</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta tabla puedes consultar las distintas tareas que vas a desarrollar para llegar a tu meta: la realización de tu Atlas interactivo. Además, te relaciono cada tarea con los criteriosde evaluación asociados a la misma. </p>
+<p><img src="{{context_path}}/content/resources/mceclip1.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777834290408-2wa41z7ms","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta tabla puedes consultar las distintas tareas que vas a desarrollar para llegar a tu meta: la realización de tu Atlas interactivo. Además, te relaciono cada tarea con los criteriosde evaluación asociados a la misma. </p>\n<p><img src=\"{{context_path}}/content/resources/mceclip1.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moq545vd-w7iw589eb</odePageId>
+  <odeParentPageId>page-moq545us-hy6avywix</odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moq545vd-w7iw589eb</odePageId>
+      <odeBlockId>block-1777834432122-px1sy11qe</odeBlockId>
+      <blockName>¿Con qué me vas a evaluar?</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moq545vd-w7iw589eb</odePageId>
+          <odeBlockId>block-1777834432122-px1sy11qe</odeBlockId>
+          <odeIdeviceId>idevice-1777834432121-cadtudfnt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En la presente propuesta didáctica, centrada en la elaboración de un atlas interactivo sobre el periodo de la Reconquista, se han seleccionado dos instrumentos de evaluación complementarios con el objetivo de valorar tanto el proceso de aprendizaje como el producto final. </p>
+<p>En primer lugar, se empleará el <span style="background-color: #2dc26b;"><strong>cuaderno de trabajo del alumnado </strong></span>como instrumento de evaluación continua. En él, los estudiantes recogerán la información investigada, la organizarán y realizarán una primera síntesis de los contenidos que posteriormente trasladarán al atlas. Este cuaderno será revisado al final de cada sesión, lo que permitirá llevar a cabo un seguimiento sistemático del progreso del alumnado, detectar posibles dificultades y ofrecer retroalimentación inmediata. Asimismo, este instrumento facilita la evaluación de aspectos como la capacidad de búsqueda y selección de información, la organización de ideas y el rigor en la toma de apuntes. </p>
+<p>En segundo lugar, se evaluará el <span style="background-color: #2dc26b;"><strong>atlas interactivo</strong></span> como producto final del proyecto, concebido como un trabajo monográfico. A través de este instrumento se valorará la integración de los aprendizajes adquiridos, así como el desarrollo de competencias clave. Los criterios de evaluación incluirán la creatividad en la presentación, el grado de interactividad del recurso elaborado y, de manera prioritaria, la veracidad y el rigor histórico de la información incluida. </p>
+<p>En conjunto, la utilización de ambos instrumentos responde a un enfoque de evaluación formativa y continua, permitiendo obtener una visión global del aprendizaje del alumnado. Mientras que el cuaderno de trabajo evidencia el proceso seguido, el atlas interactivo refleja el resultado final, garantizando así una evaluación más completa, objetiva y ajustada a los objetivos de la actividad. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777834432121-cadtudfnt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En la presente propuesta didáctica, centrada en la elaboración de un atlas interactivo sobre el periodo de la Reconquista, se han seleccionado dos instrumentos de evaluación complementarios con el objetivo de valorar tanto el proceso de aprendizaje como el producto final. </p>\n<p>En primer lugar, se empleará el <span style=\"background-color: #2dc26b;\"><strong>cuaderno de trabajo del alumnado </strong></span>como instrumento de evaluación continua. En él, los estudiantes recogerán la información investigada, la organizarán y realizarán una primera síntesis de los contenidos que posteriormente trasladarán al atlas. Este cuaderno será revisado al final de cada sesión, lo que permitirá llevar a cabo un seguimiento sistemático del progreso del alumnado, detectar posibles dificultades y ofrecer retroalimentación inmediata. Asimismo, este instrumento facilita la evaluación de aspectos como la capacidad de búsqueda y selección de información, la organización de ideas y el rigor en la toma de apuntes. </p>\n<p>En segundo lugar, se evaluará el <span style=\"background-color: #2dc26b;\"><strong>atlas interactivo</strong></span> como producto final del proyecto, concebido como un trabajo monográfico. A través de este instrumento se valorará la integración de los aprendizajes adquiridos, así como el desarrollo de competencias clave. Los criterios de evaluación incluirán la creatividad en la presentación, el grado de interactividad del recurso elaborado y, de manera prioritaria, la veracidad y el rigor histórico de la información incluida. </p>\n<p>En conjunto, la utilización de ambos instrumentos responde a un enfoque de evaluación formativa y continua, permitiendo obtener una visión global del aprendizaje del alumnado. Mientras que el cuaderno de trabajo evidencia el proceso seguido, el atlas interactivo refleja el resultado final, garantizando así una evaluación más completa, objetiva y ajustada a los objetivos de la actividad. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moq545vd-rr0m4dpis</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moq545vd-rr0m4dpis</odePageId>
+      <odeBlockId>block-1777834832599-6prddbfdg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-moq545vd-rr0m4dpis</odePageId>
+      <odeBlockId>block-1777835128157-rvhf4dmae</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moq545vd-rr0m4dpis</odePageId>
+          <odeBlockId>block-1777835128157-rvhf4dmae</odeBlockId>
+          <odeIdeviceId>idevice-1777835128155-twin58ff0</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Atlas interactivo de la Reconquista</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">El alumnado elaborará un atlas interactivo digital en el que representará la evolución de los territorios durante la Reconquista, incluyendo mapas, líneas del tiempo, descripciones de acontecimientos relevantes y localización de los principales reinos. A través de esta actividad, se pretende que comprendan los cambios territoriales, identifiquen las distintas etapas del proceso y analicen las relaciones entre los diferentes grupos históricos. Además, se trabajará el desarrollo de la competencia digital mediante el uso de herramientas tecnológicas, así como habilidades de organización de la información, trabajo cooperativo y síntesis de contenidos.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Rocío Sánchez</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
